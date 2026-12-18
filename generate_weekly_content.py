@@ -48,7 +48,7 @@ def generate_week(out_path: str, pillar_index: int | None = None):
     prompt = f"{SYSTEM_PROMPT}\n\nThis week's angle: {pillar}"
 
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+            model="gemini-3.5-flash",
         contents=[prompt],
     )
 
